@@ -10,6 +10,16 @@ FAIREEH Research & Consulting is the research and consulting arm under FAIREEH. 
 - **AI Research** — research into the possibilities and responsible use of artificial intelligence, and how AI can serve people and communities.
 - **AI System Development** — design and building of AI systems that put research into practice.
 
+## Local Expert Development
+
+We support the development of local experts who can work across cultures and communities with confidence and care.
+
+- **Cultural sensitivity and global communication** — listening first, respecting local context, and communicating clearly across languages, cultures, and expectations.
+- **Experience over certificates** — valuing lived experience, practical judgement, and proven work in the field more than formal certificates alone.
+- **Mentoring and coordinating volunteers** — guiding, supporting, and coordinating volunteers so that their contribution is meaningful, well organised, and sustainable.
+- **Conflict resolution** — addressing misunderstanding and disagreement early, fairly, and constructively, with respect for all parties.
+- **Optional training** — training can be provided where useful in multicultural understanding, international development, volunteer management, and facilitation.
+
 ## Projects and Initiatives
 
 Within that broader work, individual projects and initiatives explore particular questions and applications. The following is one such project/initiative under FAIREEH Research & Consulting.
