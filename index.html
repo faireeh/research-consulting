@@ -4,48 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FAIREEH Research &amp; Consulting</title>
-<meta name="description" content="FAIREEH Research & Consulting — research and consulting on Gift Economy global economic systems, and AI research and system building. GETogether is one initiative under it.">
+<meta name="description" content="FAIREEH Research &amp; Consulting — research and consulting on Gift Economy global economic systems, local expert development, and artificial intelligence research and system building.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#16324a;background:#f4f8f8;line-height:1.65}
-header{background:linear-gradient(135deg,#071d33,#0b3556 55%,#0e7c7b);color:#fff;padding:72px 24px 64px}
-.wrap{max-width:980px;margin:auto}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:#7fe3dd;font-weight:700;font-size:.85rem;margin:0}
-h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;margin:.35em 0}.lead{font-size:1.2rem;max-width:760px}
-main{padding:48px 24px 64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:24px 0 8px}
-.card{background:#fff;border-top:5px solid #0e7c7b;border-radius:14px;padding:26px;box-shadow:0 8px 28px rgba(11,53,86,.10)}
-h2{color:#0b3556;margin-top:0}.card h3{color:#0b3556;margin-top:0}
-a{color:#0e7c7b;font-weight:700}footer{background:#071d33;color:#cfe8e7;padding:28px 24px}
-.btn{display:inline-block;margin-top:18px;background:#0e7c7b;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px}
-.overview{max-width:820px}.overview p{font-size:1.08rem}
-.projects{margin-top:56px}.projects>p{max-width:820px}
-.initiative{margin-top:24px;background:#fff;border-radius:18px;padding:36px;box-shadow:0 8px 28px rgba(11,53,86,.12)}
-.initiative .eyebrow{color:#0e7c7b;margin:0 0 8px}.initiative h3{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 14px;color:#0b3556;line-height:1.15}
-.initiative h4{color:#0b3556;margin:34px 0 8px;font-size:1.15rem}.initiative-lead{font-size:1.15rem}
-.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;margin:30px 0 8px;padding:0;list-style:none}
-.flow li{flex:1 1 130px;background:#eef7f7;border:2px solid #0e7c7b;border-radius:14px;padding:18px 14px;text-align:center}
-.flow strong{display:block;color:#0b3556;line-height:1.3}.flow small{display:block;margin-top:6px;color:#41657d;line-height:1.4}
-.flow .arrow{flex:0 0 auto;align-self:center;background:none;border:0;padding:0;color:#0e7c7b;font-size:1.6rem;font-weight:700}
-.tagline{font-size:1.2rem;font-weight:700;color:#0e7c7b}
-@media(max-width:640px){.initiative{padding:26px}.flow{flex-direction:column}.flow .arrow{transform:rotate(90deg)}}
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: #162033; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 18px; line-height: 1.7; }
+  a { color: #0a5c54; font-weight: 700; text-underline-offset: 3px; }
+  a:hover { color: #073f3a; }
+  a:focus-visible { outline: 3px solid #0e7c7b; outline-offset: 3px; }
+  nav { max-width: 920px; margin: 0 auto; padding: 20px 24px; background: #ffffff; border-bottom: 3px solid #0e7c7b; line-height: 1.9; }
+  nav a { color: #102a43; text-decoration: none; margin: 0 4px; }
+  nav a:first-child { margin-left: 0; }
+  nav a:hover { color: #0a5c54; text-decoration: underline; }
+  header { background: #ffffff; color: #162033; padding: 52px 24px 8px; }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  .eyebrow { margin: 0; letter-spacing: .18em; text-transform: uppercase; font-size: .82rem; font-weight: 700; color: #0a5c54; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.12; margin: .35em 0; color: #102a43; }
+  .lead { font-size: 1.25rem; line-height: 1.6; max-width: 780px; color: #24344d; }
+  .btn { display: inline-block; margin-top: 10px; background: none; color: #0a5c54; text-decoration: underline; text-underline-offset: 4px; padding: 0; }
+  main { background: #ffffff; color: #162033; padding: 28px 24px 64px; }
+  section { margin-top: 48px; }
+  section:first-child { margin-top: 16px; }
+  h2 { color: #102a43; font-size: 1.75rem; line-height: 1.3; margin: 0 0 18px; padding-bottom: 10px; border-bottom: 2px solid #d9e6e2; }
+  h3 { color: #102a43; line-height: 1.35; }
+  p, li { color: #162033; }
+  .overview { max-width: 840px; }
+  .overview p { font-size: 1.08rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+  .card { background: #ffffff; border: 1px solid #d7e0e6; border-top: 4px solid #0e7c7b; border-radius: 10px; padding: 24px; }
+  .card h3 { margin-top: 0; }
+  .card p { margin-bottom: 0; }
+  ul { padding-left: 1.35em; }
+  li { margin: 8px 0; }
+  .projects > p { max-width: 840px; }
+  footer { background: #f5f7f8; color: #24344d; border-top: 1px solid #d7e0e6; padding: 28px 24px; font-size: .98rem; }
+  footer a { color: #0a5c54; }
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    nav, header, main, footer { padding-left: 20px; padding-right: 20px; }
+    header { padding-top: 38px; }
+    nav { font-size: 1rem; }
+    .grid { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
-<nav style="max-width:980px;margin:0 auto;padding:18px 24px"><a href="./">Home</a> | <a href="projects/">Projects</a> | <a href="consulting/">Consulting</a> | <a href="resources/">Resources</a> | <a href="news/">News</a></nav><header> <header><div class="wrap"><p class="eyebrow">Under FAIREEH</p><h1>FAIREEH Research &amp; Consulting</h1><p class="lead">Consulting and research on global economic systems based on the Gift Economy, and research and system building in artificial intelligence.</p><a class="btn" href="https://faireeh.org">Visit FAIREEH &rarr;</a></div></header>
-<main><div class="wrap">
-<section class="overview" aria-labelledby="about-title">
-<h2 id="about-title">About FAIREEH Research &amp; Consulting</h2>
-<p>FAIREEH Research &amp; Consulting is the research and consulting arm under FAIREEH. It brings together two lines of work: research and consulting on global economic systems based on the Gift Economy, and research and system building in artificial intelligence.</p>
-<p>Within that broader work, individual projects and initiatives explore particular questions and applications. GETogether, introduced below, is one such initiative &mdash; a project under FAIREEH Research &amp; Consulting, rather than the whole of it.</p>
-</section>
-<h2 style="margin-top:48px">Areas of Research and Consulting</h2><div class="grid">
-<section class="card"><h3>Gift Economy Global Economic Systems</h3><p>We provide research and consulting on global economic systems based on the Gift Economy &mdash; exploring how giving, sharing, and reciprocity can shape a more humane economy.</p></section>
-<section class="card"><h3>AI Research</h3><p>We research the possibilities and responsible use of artificial intelligence, with an eye to how AI can serve people and communities.</p></section>
-<section class="card"><h3>AI System Development</h3><p>We design and build AI systems that put research into practice, turning ideas into working tools.</p></section>
-</div>
-<section class="projects" aria-labelledby="local-expert-development-title"><h2 id="local-expert-development-title">Local Expert Development</h2><p>We support the development of local experts who can work across cultures and communities with confidence and care.</p><ul><li><strong>Cultural sensitivity and global communication</strong> — listening first, respecting local context, and communicating clearly across languages, cultures, and expectations.</li><li><strong>Experience over certificates</strong> — valuing lived experience, practical judgement, and proven work in the field more than formal certificates alone.</li><li><strong>Mentoring and coordinating volunteers</strong> — guiding, supporting, and coordinating volunteers so that their contribution is meaningful, well organised, and sustainable.</li><li><strong>Conflict resolution</strong> — addressing misunderstanding and disagreement early, fairly, and constructively, with respect for all parties.</li><li><strong>Optional training</strong> — training can be provided where useful in multicultural understanding, international development, volunteer management, and facilitation.</li></ul></section><section class="projects" aria-labelledby="projects-title">
-<h2 id="projects-title">Projects and Initiatives</h2>
-<p>The following are projects/initiatives carried out under FAIREEH Research &amp; Consulting.</p>
-<ul><li><a href="getogether/">GETogether</a> — our Austin hub for Gift Economy Technology, where promising student capstone software is incubated into companies, and successful projects are spun out as ventures.</li> <li><a href="global-exploration/">Global Exploration</a> — incentive travel, global culture experience and awareness, local expert development, and mentoring.</p>
-</section>
-</div></main>
-<footer><div class="wrap">&copy; FAIREEH Research &amp; Consulting &middot; Under FAIREEH &middot; <a href="https://faireeh.org">faireeh.org</a></div></footer>
-</body></html>
+<nav><a href="./">Home</a> | <a href="projects/">Projects</a> | <a href="consulting/">Consulting</a> | <a href="resources/">Resources</a> | <a href="news/">News</a></nav>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Under FAIREEH</p>
+    <h1>FAIREEH Research &amp; Consulting</h1>
+    <p class="lead">Consulting and research on global economic systems based on the Gift Economy, and research and system building in artificial intelligence.</p>
+    <a class="btn" href="https://faireeh.org">Visit FAIREEH &rarr;</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="overview" aria-labelledby="about-title">
+      <h2 id="about-title">About FAIREEH Research &amp; Consulting</h2>
+      <p>FAIREEH Research &amp; Consulting is the research and consulting arm under FAIREEH. It brings together work on Gift Economy global economic systems and artificial intelligence research and system building.</p>
+      <p>Our work focuses on how giving, trust, and voluntary contribution can support economic relationships, community ventures, and long-term social value, while AI is studied and built as a practical tool for research, coordination, education, and new forms of enterprise.</p>
+    </section>
+    <section aria-labelledby="areas-title">
+      <h2 id="areas-title">Areas of Work</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Gift Economy Systems</h3>
+          <p>Research and consulting on global economic systems based on the Gift Economy, including models for contribution, reciprocity, community enterprise, and sustainable livelihoods.</p>
+        </article>
+        <article class="card">
+          <h3>AI Research &amp; Systems</h3>
+          <p>Research and system building in artificial intelligence, with practical attention to tools that help people learn, coordinate, create, and serve their communities.</p>
+        </article>
+        <article class="card">
+          <h3>Local Expert Development</h3>
+          <p>Development of local experts who can connect global ideas with local knowledge, culture, language, networks, and on-the-ground opportunities.</p>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="local-title">
+      <h2 id="local-title">Local Expert Development</h2>
+      <p>Local expert development is a core part of our consulting and project work. We help identify, train, and support people who can serve as trusted bridges between communities, partners, and global initiatives.</p>
+      <ul>
+        <li>Local research and opportunity mapping</li>
+        <li>Culture, language, and community understanding</li>
+        <li>Mentoring and leadership development</li>
+        <li>Partner coordination and project support</li>
+        <li>Gift Economy practice in local contexts</li>
+      </ul>
+    </section>
+    <section class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects and Initiatives</h2>
+      <p>The following initiatives are presented under FAIREEH Research &amp; Consulting as part of our broader work in community enterprise, global awareness, and local expert development.</p>
+      <ul>
+        <li><strong><a href="projects/getogether/">GETogether</a></strong> &mdash; our Austin hub for Gift Economy community, collaboration, and local ventures.</li>
+        <li><strong><a href="projects/global-exploration/">Global Exploration</a></strong> &mdash; incentive travel, global culture experience and awareness, local expert development, and mentoring.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">&copy; FAIREEH Research &amp; Consulting &middot; Under <a href="https://faireeh.org">FAIREEH</a> &middot; <a href="https://faireeh.org">faireeh.org</a></div></footer>
+</body>
+</html>
