@@ -22,7 +22,10 @@ We support the development of local experts who can work across cultures and com
 
 ## Projects and Initiatives
 
-Within that broader work, individual projects and initiatives explore particular questions and applications. The following is one such project/initiative under FAIREEH Research & Consulting.
+Within that broader work, individual projects and initiatives explore particular questions and applications. The following are such projects/initiatives under FAIREEH Research & Consulting:
+
+- [GETogether](getogether/) — our Austin hub for Gift Economy Technology, where promising student capstone software is incubated into companies, and successful projects are spun out as ventures.
+- [Global Exploration](global-exploration/) — incentive travel for volunteers, using global travel to deepen multicultural understanding and international experience.
 
 ### GETogether Initiative
 
